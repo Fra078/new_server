@@ -21,7 +21,7 @@ x-nas: &nas
 services:
   lidarr:
     # nightly: necessario per i plugin (Tubifarry, Deemix)
-    image: lscr.io/linuxserver/lidarr:nightly-4.0.0.5227-ls227@sha256:969a82b8374db468eb9f68ce3cec88c747b5a9cda28f00fa617ee45c9e8e76c0
+    image: lscr.io/linuxserver/lidarr:nightly-4.0.0.5260-ls232@sha256:0b0290ca518a52e2c751b70885865aee34e4ed8225574fd75f6a5ea14bb8cd0d
     container_name: lidarr
     environment: *env
     volumes:

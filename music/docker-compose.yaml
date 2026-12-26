@@ -48,7 +48,7 @@ services:
     restart: unless-stopped
 
   lidarr-downloader:
-    image: angrido/lidarr-downloader:latest@sha256:8cd0a8dda8d915383d05d1907700c66aca77e6f1fd70a8e1a08d1d4dcc4c0d6e
+    image: angrido/lidarr-downloader:latest@sha256:2a6bb87d520cd10a97606cda9a64fe51b1a5d6d35844586307c8da0c16e7f3b5
     container_name: lidarr-downloader
     environment:
       <<: *env
